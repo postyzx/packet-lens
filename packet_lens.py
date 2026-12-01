@@ -9,7 +9,7 @@ Capabilities:
   - dns     : Async A/AAAA DNS resolver with FQDN and reverse PTR lookup
   - inspect : Unified diagnostic suite (DNS + TCP probe + TLS inspection)
 
-Copyright (c) 2026 POSTYZX (harmfuldz-netizen). MIT License.
+Copyright (c) 2026 POSTYZX (@postyzx). MIT License.
 """
 
 from __future__ import annotations

@@ -2,12 +2,12 @@
 
 **Network Diagnostics Suite — Python 3 Stdlib CLI + Interactive Web Packet & CIDR Workbench.**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-10B981?style=for-the-badge)](https://harmfuldz-netizen.github.io/packet-lens/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-10B981?style=for-the-badge)](https://postyzx.github.io/packet-lens/)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-38BDF8?style=for-the-badge)](#architecture)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B%20Stdlib-A78BFA?style=for-the-badge)](#python-cli-usage)
 [![License: MIT](https://img.shields.io/badge/License-MIT-94A3B8?style=for-the-badge)](LICENSE)
 
-> **Live Web Workbench:** [https://harmfuldz-netizen.github.io/packet-lens/](https://harmfuldz-netizen.github.io/packet-lens/)
+> **Live Web Workbench:** [https://postyzx.github.io/packet-lens/](https://postyzx.github.io/packet-lens/)
 
 ---
 
@@ -87,4 +87,4 @@ No build tools, no bundlers, no runtime npm dependencies. Open `index.html` dire
 
 ## License
 
-MIT © 2026 POSTYZX / harmfuldz-netizen. See [LICENSE](LICENSE).
+MIT © 2026 POSTYZX (@postyzx). See [LICENSE](LICENSE).
